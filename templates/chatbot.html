@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dermacare Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="chat-container">
+  <div class="chat-header">DERMACARE ASSISTANT</div>
+
+  <div id="chatBox" class="chat-box"></div>
+
+  <div class="input-container">
+    <input type="text" id="userInput" placeholder="Type your skin problem...">
+    <button id="sendBtn">Send</button>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
